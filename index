@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111411">
+
+<title>Michael | Traders Outpost</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background:
+        radial-gradient(circle at top, #263128 0%, #111612 45%, #090b09 100%);
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.card {
+    width: 100%;
+    max-width: 480px;
+    background: #171b18;
+    border: 1px solid #303630;
+    border-radius: 28px;
+    overflow: hidden;
+    box-shadow: 0 24px 70px rgba(0,0,0,.55);
+}
+
+.logo {
+    background: #eee8d9;
+    color: #111;
+    padding: 28px 20px;
+    text-align: center;
+}
+
+.logo-main {
+    font-size: 34px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo-sub {
+    margin-top: 5px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 4px;
+}
+
+.content {
+    padding: 30px 24px 26px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 43px;
+    line-height: 1;
+}
+
+.role {
+    margin-top: 9px;
+    margin-bottom: 28px;
+    color: #b9c0ba;
+    font-size: 17px;
+}
+
+.role strong {
+    color: #ffffff;
+}
+
+.actions {
+    display: grid;
+    gap: 12px;
+}
+
+.btn {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    width: 100%;
+    min-height: 70px;
+    padding: 14px 17px;
+
+    text-decoration: none;
+    color: #ffffff;
+
+    background: #232824;
+    border: 1px solid #373d38;
+    border-radius: 16px;
+}
+
+.btn:active {
+    transform: scale(.98);
+}
+
+.btn.primary {
+    background: #c69a45;
+    border-color: #d4ad60;
+    color: #111411;
+}
+
+.icon {
+    width: 34px;
+    font-size: 25px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.bt {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.label {
+    font-size: 13px;
+    opacity: .72;
+    margin-bottom: 3px;
+}
+
+.value {
+    font-size: 17px;
+    font-weight: 700;
+    overflow-wrap: anywhere;
+}
+
+.footer {
+    margin-top: 27px;
+    padding-top: 20px;
+    border-top: 1px solid #303630;
+
+    color: #969d97;
+    font-size: 13px;
+    line-height: 1.6;
+    text-align: center;
+}
+
+@media (max-width: 420px) {
+    body {
+        padding: 12px;
+    }
+
+    .content {
+        padding: 26px 18px 22px;
+    }
+
+    h1 {
+        font-size: 39px;
+    }
+
+    .value {
+        font-size: 15px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="card">
+
+    <div class="logo">
+        <div class="logo-main">TRADERS OUTPOST</div>
+        <div class="logo-sub">PORTABLE BUILDINGS</div>
+    </div>
+
+    <section class="content">
+
+        <h1>Michael</h1>
+
+        <div class="role">
+            Sales Manager · <strong>Traders Outpost</strong>
+        </div>
+
+        <div class="actions">
+
+            <a class="btn primary" href="tel:+17249777880">
+                <span class="icon">☎</span>
+                <span class="bt">
+                    <span class="label">Call or Text</span>
+                    <span class="value">724-977-7880</span>
+                </span>
+            </a>
+
+            <a class="btn" href="mailto:tradersoutpost@icloud.com">
+                <span class="icon">✉</span>
+                <span class="bt">
+                    <span class="label">Email</span>
+                    <span class="value">tradersoutpost@icloud.com</span>
+                </span>
+            </a>
+
+            <a class="btn"
+               href="https://tradersoutpostpa.com/"
+               target="_blank"
+               rel="noopener">
+
+                <span class="icon">↗</span>
+
+                <span class="bt">
+                    <span class="label">Website</span>
+                    <span class="value">tradersoutpostpa.com</span>
+                </span>
+            </a>
+
+        </div>
+
+        <div class="footer">
+            Sheds · Garages · Pavilions · Custom Buildings · Shed Moving · Custom Moves
+        </div>
+
+    </section>
+
+</main>
+
+</body>
+</html>
